@@ -1,0 +1,29 @@
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
+int main() {
+    int n;
+    int k;
+    cin >> n >> k;
+    vector<vector<int>> vec_arr(n);
+    for (int f = 0; f < k; f++){ //This loop gets the length of the Variable-Length Arrays
+        int a;
+        int b;
+        cin >> a;
+        for(int i = 0; i < a; i++){ //This loop adds the values to the array
+            cin >> b;
+            vec_arr[f].push_back(b);
+        }
+    }
+    for(int i = 0; i < k; i++){ //Prints values
+        int x;
+        int y;
+        cin >> x >> y;
+        cout << vec_arr.at(x).at(y) << endl;
+    }
+    
+    return 0;
+}
+//Credits to https://cplusplus.com/reference/vector/vector/ & https://www.geeksforgeeks.org/cpp/vector-of-vectors-in-c-stl-with-examples/
